@@ -2,7 +2,7 @@
 CLI Journal
 
 ## Description
-To be used as a personal notebook or diary and entries will be stored in a .txt file, which will be created upon first entry
+To be used as a personal notebook or diary and entries will be stored in a .txt file, which will be created upon first entry. Automatically creates a password.txt upon running program for the first time. Journal entries will be stored in a separate txt file and organised by date 
 
 ## Features
 - Add entry
@@ -10,14 +10,16 @@ To be used as a personal notebook or diary and entries will be stored in a .txt 
 - View entry
 - Delete entry
 - Edit entry
+- Reset password
 
 ## Installation
-- Run with python
+```bash
+git clone https://github.com/mdh-danial/journal.git
+cd cli_journal
+python journal.py 
+```
 
-## Usage
-How to use the project.
-
-## What I Learned (optional)
+## What I Learned
 I used ChatGPT to ask questions regarding what functionalities to implement, but never directly use it to write code 
 for me. I also asked ChatGPT to give me summaries of the documentation for random, and datetime libraries. This allowed me to learn a lot of new things:
 1) datetime.datetime.now() which simply means to obtain the current time now.
