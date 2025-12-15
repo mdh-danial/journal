@@ -16,6 +16,7 @@ To be used as a personal notebook or diary and entries will be stored in a .txt 
 ```bash
 git clone https://github.com/mdh-danial/journal.git
 cd cli_journal
+pip install -r requirements.txt
 python journal.py 
 ```
 
